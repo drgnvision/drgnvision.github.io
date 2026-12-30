@@ -128,7 +128,7 @@
                     var c = 0;
                     $.each(rows, function (i, r) { c += r.qty(); });
                     if (!c) { alert('주문할 수량을 선택해 주세요.'); return; }
-                    $f.find(cart ? '.js_btn_add_cart' : '.js_btn_add_order').first().trigger('click');
+                    $(cart ? '.js_btn_add_cart' : '.js_btn_add_order').first().trigger('click');
                 }, true);
             });
         } else {
@@ -149,6 +149,8 @@
         });
     }
     function trim() {
+        $('dt').filter(function () { return /^적립예정 마일리지/.test($.trim($(this).text())); }).closest('dl').hide();
+        $('.board_zone_list iframe').on('load', function () { try { $(this.contentDocument).find('.btn_date_check').css({ backgroundColor: '#26272a', borderColor: '#26272a' }); } catch (e) {} });
         var $w = $('.order_wrap, .order_cart, .content');
         $w.find('th').filter(function () { return $.trim($(this).text()) === '할인/적립'; }).each(function () {
             $(this).closest('table').find('col').eq($(this).index()).hide();

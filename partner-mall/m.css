@@ -88,7 +88,9 @@
 .nav_banner .nav_login{margin-top:8px!important}
 .nav_category{margin-top:0!important;padding-top:8px!important}
 /* 장바구니, 내 정보 */
-.js_coupon_apply,.coupon_apply_btn,.cart_coupon_apply,.mypage_number_summary{display:none!important}
+.js_coupon_apply,.coupon_apply_btn,.cart_coupon_apply,.mypage_number_summary li:not(:has(a[href*="deposit"])){display:none!important}
+.mypage_number_summary li{width:100%!important}
+section.guide article,section.company article,section.company article p{word-break:keep-all;font-size:15px!important;line-height:1.8!important}
 .mypage_index .mypage_menu:has(a[href*="coupon"]),.mypage_index li:has(a[href*="wish_list"]),.mypage_index li:has(a[href*="goods_review"]){display:none!important}
 .mypage_index .mypage_menu h3,.mypage_index .mypage_menu .tit{font-size:18px;font-weight:600}
 .mypage_index .mypage_menu li a{font-size:16px}
@@ -102,3 +104,10 @@
 .onai_mview .js_goods_view_buy_btn li a{padding:0!important;text-align:center}
 .onai_mview .js_goods_view_buy_btn li+li{margin-left:10px!important}
 .goods_info_list li.price span.c_price{color:#26272a!important}
+.js_goods_view_buy_btn ul{display:flex!important;gap:10px;width:auto!important}
+.js_goods_view_buy_btn ul li{flex:1 1 0;width:auto!important;margin:0!important;float:none!important}
+.onai_main li *,.goods_product_list li *,.onai_mview h2,.onai_mview h3{word-break:keep-all!important}
+.goods_list #goodslist{margin-top:-24px!important}
+.detail_sub_lst li.selected{border-color:#26272a!important}
+.detail_sub_lst li span,.detail_sub_lst li em,.detail_sub_lst li strong{color:#5b3e96!important}
+.foot_certify{background:transparent!important}
