@@ -88,4 +88,17 @@
 .nav_banner .nav_login{margin-top:8px!important}
 .nav_category{margin-top:0!important;padding-top:8px!important}
 /* 장바구니, 내 정보 */
-.js_coupon_apply,.coupon_apply_btn,.cart_coupon_btn{display:none!important}
+.js_coupon_apply,.coupon_apply_btn,.cart_coupon_apply,.mypage_number_summary{display:none!important}
+.mypage_index .mypage_menu:has(a[href*="coupon"]),.mypage_index li:has(a[href*="wish_list"]),.mypage_index li:has(a[href*="goods_review"]){display:none!important}
+.mypage_index .mypage_menu h3,.mypage_index .mypage_menu .tit{font-size:18px;font-weight:600}
+.mypage_index .mypage_menu li a{font-size:16px}
+.prd_cate li:has(>a[href*="cateCd=005"]),.prd_cate li:has(>a[href*="cateCd=006"]){display:none}
+.nav_banner{display:flex;flex-direction:column}
+.nav_banner .login_txt{order:1;width:auto!important;float:none!important;text-align:left;font-size:15px;line-height:1.6}
+.nav_banner .nav_login{order:2;width:auto!important;float:none!important;text-align:left}
+.nav_banner .nav_login ul{justify-content:flex-start;text-align:left}
+.onai_main .onai_sec>ul>li,.onai_main .goods_prd_item2,.onai_main .goods_prd_item2_box,.goods_product_list .goods_prd_item{width:100%!important}
+.onai_main .btn_box{display:none!important}
+.onai_mview .js_goods_view_buy_btn li a{padding:0!important;text-align:center}
+.onai_mview .js_goods_view_buy_btn li+li{margin-left:10px!important}
+.goods_info_list li.price span.c_price{color:#26272a!important}

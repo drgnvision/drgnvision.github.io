@@ -157,10 +157,15 @@
         $w.find('td.td_benefit').hide();
         $('.side_cont dt').filter(function () { return /은행계좌 안내/.test($(this).text()) && !$.trim($(this).next().find('.info_num').text()); }).closest('dl').hide();
         $w.find('th').filter(function () { return /^(쿠폰 사용|할인 및 적립)$/.test($.trim($(this).text())); }).closest('tr').hide();
+        $('.mypage_index, .member_summary').find('li').filter(function () { return /적립예정 마일리지/.test($(this).text()); }).hide();
         $('.sub_depth1 a').each(function () { var t = $(this).text(); if (/^\s*-\s/.test(t) && !$(this).children().length) $(this).text(t.replace(/^\s*-\s*/, '')); });
     }
+    function more() {
+        var $l = $('.goods_product_list');
+        if ($l.length && $l.children('li').length < 10) $l.siblings('.btn_box').hide();
+    }
     $(function () {
-        try { cards(document); group(); title(); stepper(); fold(); trim(); } catch (e) { if (window.console) console.error('ONAI', e); }
+        try { cards(document); group(); title(); stepper(); fold(); trim(); more(); } catch (e) { if (window.console) console.error('ONAI', e); }
         var m = location.search.match(/cateCd=(\d{3})/);
         if (m) $('.oh_nav a[data-cate="' + m[1] + '"]').addClass('on');
         $(document).ajaxComplete(function () { cards(document); setTimeout(function () { try { stepper(); } catch (e) {} }, 50); });
