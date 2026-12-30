@@ -125,8 +125,15 @@
             if (!open) $('html,body').scrollTop($d.offset().top - 120);
         });
     }
+    function trim() {
+        var $w = $('.order_wrap, .order_cart, .content');
+        $w.find('th').filter(function () { return $.trim($(this).text()) === '할인/적립'; }).hide();
+        $w.find('td.td_benefit').hide();
+        $w.find('th').filter(function () { return /^(쿠폰 사용|할인 및 적립)$/.test($.trim($(this).text())); }).closest('tr').hide();
+        $('.sub_depth1 a').each(function () { var t = $(this).text(); if (/^\s*-\s/.test(t) && !$(this).children().length) $(this).text(t.replace(/^\s*-\s*/, '')); });
+    }
     $(function () {
-        try { cards(document); group(); title(); stepper(); fold(); } catch (e) { if (window.console) console.error('ONAI', e); }
+        try { cards(document); group(); title(); stepper(); fold(); trim(); } catch (e) { if (window.console) console.error('ONAI', e); }
         var m = location.search.match(/cateCd=(\d{3})/);
         if (m) $('.oh_nav a[data-cate="' + m[1] + '"]').addClass('on');
         $(document).ajaxComplete(function () { cards(document); });
