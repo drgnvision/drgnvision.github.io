@@ -123,7 +123,6 @@
 .item_goods_sec .delivery_cont h3,.item_goods_sec .exchange_cont h3{font-size:18px}
 /* 장바구니, 주문서 */
 img[alt="쿠폰적용"],.btn_order_choice_wish,.chk_none,#frmCart .tobe_mileage,.order_wrap .tobe_mileage{display:none!important}
-.order_wrap{padding-top:44px}
 .order_tit h2{font-size:32px!important;font-weight:700!important}
 .order_table_type table{border-top:1px solid #26272a}
 .order_table_type th{height:48px;border-left:0!important;border-right:0!important;background:#fff!important;border-bottom:1px solid #e3e3e6!important;font-size:14px!important;font-weight:500!important;color:#5c5e63!important}
@@ -148,7 +147,9 @@ img[alt="쿠폰적용"],.btn_order_choice_wish,.chk_none,#frmCart .tobe_mileage,
 .payment_final_total{border:0!important;border-radius:14px;background:#f6f6f7}
 .payment_final_total dd,.payment_final_total dd strong{color:#26272a!important}
 /* 내 정보, 고객센터 */
-.side_cont,.side_cont+.content{padding-top:44px}
+.sub_content>.side_cont,.sub_content>.side_cont+.content{padding-top:0}
+.side_cont .sub_menu_box{margin-top:0!important;padding-top:0!important}
+.side_cont h2{margin-top:0!important;padding-top:0!important}
 .side_cont h2{font-size:24px!important;font-weight:700!important;padding-left:0!important;border:0!important}
 .sub_menu_box .sub_menu_mypage>li{font-size:15px;font-weight:600}
 .sub_menu_box .sub_menu_mypage>li:before,.sub_menu_box .sub_menu_mypage>li:after{display:none!important}
@@ -163,3 +164,14 @@ img[alt="쿠폰적용"],.btn_order_choice_wish,.chk_none,#frmCart .tobe_mileage,
 .mypage_table_type th{height:48px;background:#fff!important;border-left:0!important;border-right:0!important;font-size:14px!important;font-weight:500!important;color:#5c5e63!important}
 .mypage_table_type td{border-left:0!important;border-right:0!important;font-size:15px}
 .btn_reorder_to_cart,.btn_reorder_direct{height:44px!important;padding:0 20px!important;border-radius:999px!important;font-size:14px!important}
+.order_table_type .btn_gray_list a,.order_table_type .btn_gray_list a em,.order_table_type .btn_gray_list button,.order_table_type .btn_gray_list button em{font-size:13px;line-height:28px;white-space:nowrap}
+.order_table_type table.table_left{border-top:0}
+.order_table_type table.table_left th{text-align:left;background:#fff!important;font-size:15px!important}
+.order_table_type table.table_left input[type=text]{height:44px!important;padding:0 14px!important;font-size:15px;box-sizing:border-box;border:1px solid #c9cace}
+.order_table_type .chosen-single{height:44px!important;line-height:42px!important;border-radius:10px!important;border-color:#c9cace!important}
+.order_table_type .chosen-single div b{margin-top:7px}
+.btn_post_search{height:44px!important;padding:0 18px!important;border:1px solid #c9cace!important;border-radius:999px!important;background:#fff!important;font-size:14px!important}
+.mypage_order_info_cont ol li strong{box-sizing:border-box;height:52px!important;line-height:52px!important;padding:0!important}
+.sub_menu_box .sub_menu_mypage>li{background:none!important;border:0!important}
+.btn_reorder_to_cart{border-color:#26272a!important;background:#fff!important;color:#26272a!important}
+.btn_reorder_direct{border-color:#26272a!important;background:#26272a!important;color:#fff!important}

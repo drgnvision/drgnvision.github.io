@@ -1,0 +1,21 @@
+{*** 쇼핑몰 메인본문 | main/index.php ***}
+{ # header }
+<!-- ONAI 파트너몰 첫 화면 (2026-12-31). 상품은 메인상품진열 'All Products'(sno 5)에서 가져와 브랜드별로 나눠 보여줌 -->
+<div class="main onai_main">
+	<div class="om_head">
+		<h2>재고 주문</h2>
+		<p>협약점 공급가, 부가세 포함</p>
+	</div>
+	<div class="best_prd onai_group">
+		{=includeWidget('goods/_goods_display_main.html','sno','5')}
+	</div>
+	<div class="om_guide">
+		<h3>주문 안내</h3>
+		<dl><dt>수량</dt><dd>색상별 5개 단위로 주문합니다. MD는 1개부터 가능합니다.</dd></dl>
+		<dl><dt>색상</dt><dd>전 제품 건메탈, 브라운</dd></dl>
+		<dl><dt>결제</dt><dd>카드 선결제</dd></dl>
+	</div>
+</div>
+{=includeWidget('proc/_populate.html', 'sno', '1')}
+<!-- //main -->
+{ # footer }
